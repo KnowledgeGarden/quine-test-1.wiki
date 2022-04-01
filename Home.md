@@ -1,0 +1,2 @@
+Welcome to the quine-test-1 wiki!
+The project concept is about exploring intuitions about the [Quine](https://quine.io/) database in connection with the [WordGram](https://docs.google.com/document/d/1-DWsXSxGqAkBGfuRvUfK8XNE73aUeg4sFFYOEVVnu3U/edit?usp=sharing) graph of the [ASR](https://docs.google.com/document/d/1m03Flo7sjUJZdkpJcAPRH6ARK0CcJdA1LQ1erApnNjc/edit?usp=sharing) component of Scholar's Companion. (the linked documents are pretty stale at the moment)
